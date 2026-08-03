@@ -1,26 +1,106 @@
+:root {
+    /* spacing */
+    --spacing-xs: 4px;
+    --spacing-sm: 8px;
+    --spacing-md: 12px;
+    --spacing-lg: 24px;
+}
+
 html { 
     box-sizing: border-box 
 } 
 
 *, *::before, *::after { 
-    box-sizing: inherit 
-}
-
-.attribution { 
-    font-size: 0.6875rem; 
-    text-align: center; 
-}
-
-.attribution a { 
-    color: hsl(228, 45%, 44%); 
+    box-sizing: inherit;
+    margin: 0px;
+    padding: 0px;
 }
 
 body {
     background-color: #F4D04E;
+    font-family: 'Figtree', sans-serif;
+    font-weight: 500;
+    line-height: 1.5;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: var(--spacing-sm);
 }
 
-article {
+.card {
     background-color: #FFFFFF;
-    width: 384px;
-    height: 522px;
+    max-width: 384px;
+    border: 1px solid #111111;
+    border-radius: 20px;
+    box-shadow: var(--spacing-sm) var(--spacing-sm) 0px 0px #111111;
+    padding: var(--spacing-lg);
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+}
+
+.card__image {
+    border-radius: 10px;
+}
+
+.card__content {
+    display: flex;
+    flex-direction: column;
+    row-gap: var(--spacing-md);
+}
+
+.card__tag {
+    width: fit-content;
+    background-color: #F4D04E;
+    border-radius: 4px;
+    padding: var(--spacing-xs) var(--spacing-md);
+    font-weight: 800;
+}
+
+.card__date {
+    font-size: 0.875rem;
+}
+
+.card__title a {
+    text-decoration: none;
+    color: #111111;
+    font-size: 1.5rem;
+    font-weight: 800;
+}
+
+.card__title a:hover, .card__title a:focus-visible {
+    color: #F4D04E;
+}
+
+.card__description {
+    color: #6b6b6b;
+    font-size: 1rem;
+
+}
+
+.card__author {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+}
+
+.card__author p {
+    font-size: 0.875rem;
+    font-weight: 800;
+}
+
+.card__author img {
+    width: 32px;
+    height: 32px;
+}
+
+.attribution { 
+    font-size: 0.6875rem; 
+    text-align: center;
+}
+
+.attribution a { 
+    color: hsl(228, 45%, 44%); 
 }
