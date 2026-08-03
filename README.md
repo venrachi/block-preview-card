@@ -29,8 +29,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: <!-- TODO: paste the URL Frontend Mentor gives you after submitting -->
-- Live Site URL: <!-- TODO: your GitHub Pages / Netlify / Vercel URL -->
+- Solution URL: https://github.com/venrachi/blog-preview-card
+- Live Site URL: https://venrachi.github.io/blog-preview-card/
 
 ## My process
 
